@@ -24,6 +24,7 @@
 - [Top Rated Plumber Lafayette for Plumbing Questions](https://local-business-guides.github.io/lewis-brothers-plumber-and-hvac-lafayette/top-rated-plumber-lafayette/): Top Rated Plumber Lafayette for thoughtful plumbing guidance in Lafayette, Colorado. Check what to ask before you call Lewis Brothers Plumber & HVAC today.
 
 ## Newsroom
+- [Lafayette Property Owners Have New Pipe Repair Information from Lewis Brothers](https://local-business-guides.github.io/lewis-brothers-plumber-and-hvac-lafayette/news/2026-12-09-lafayette-property-owners-have-new-pipe-repair/): Lewis Brothers Plumber & HVAC published a Pipe Repair Lafayette guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-09)
 - [Lewis Brothers Plumber & HVAC Publishes Emergency Plumbing Guide](https://local-business-guides.github.io/lewis-brothers-plumber-and-hvac-lafayette/news/2026-11-26-lewis-brothers-plumber-hvac-publishes-emergency/): Lewis Brothers Plumber & HVAC has published a Lafayette emergency plumbing guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-26)
 - [Lafayette Residents Can Review New Plumbing Repair Guide](https://local-business-guides.github.io/lewis-brothers-plumber-and-hvac-lafayette/news/2026-11-25-lafayette-residents-can-review-new-plumbing-repair/): Lewis Brothers Plumber & HVAC released a Plumbing Repair Lafayette guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-25)
 - [Lewis Brothers Plumber & HVAC Publishes Plumbing Company Lafayette Guide](https://local-business-guides.github.io/lewis-brothers-plumber-and-hvac-lafayette/news/2026-11-25-lewis-brothers-plumber-hvac-publishes-plumbing/): Lewis Brothers Plumber & HVAC released a Plumbing Company Lafayette guide, along with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-25)
@@ -39,4 +40,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/lewis-brothers-plumber-and-hvac-lafayette/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/lewis-brothers-plumber-and-hvac-lafayette/news/rss.xml)
-- [Main resource site](https://lewis-brothers-lafayette-plumber.localwebsites.chatgpt.site/news/2026-12-08-lafayette-residents-have-a-new-drain-cleaning-guide-from/)
+- [Main resource site](https://lewis-brothers-lafayette-plumber.localwebsites.chatgpt.site/about/)
