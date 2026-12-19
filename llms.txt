@@ -46,4 +46,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/lewis-brothers-plumber-and-hvac-lafayette/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/lewis-brothers-plumber-and-hvac-lafayette/news/rss.xml)
-- [Main resource site](https://lewis-brothers-lafayette-plumber.localwebsites.chatgpt.site/about/)
+- [Main resource site](https://lewis-brothers-lafayette-plumber.localwebsites.chatgpt.site)
